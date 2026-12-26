@@ -17,7 +17,8 @@ import sys
 import tempfile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-CLI = os.path.join(os.path.dirname(HERE), "cli", "volition")
+# Another program that takes the same command line stands in for it: atrium-os's tools/atrium-dev.py.
+CLI = os.environ.get("VOLITION_CLI") or os.path.join(os.path.dirname(HERE), "cli", "volition")
 PROTOCOL = "2025-06-18"
 
 
